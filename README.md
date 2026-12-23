@@ -29,10 +29,13 @@ Does a readable model really cost accuracy? Tested on recidivism, unemployment a
 **[QRT × ENS Data Challenge](https://github.com/Mizaan-Github/qrt-asset-allocation)**<br>
 Final rank 125th out of 2,060. What a model can forecast, and what comes from rebuilding the test set.
 
-## Data challenges
+## Machine learning
 
 **[Purchase prediction](https://github.com/Mizaan-Github/purchase-prediction-kaggle)**<br>
 1st place with my team in the DSBA Kaggle competition.
+
+**[AirSense Paris](https://github.com/Mizaan-Github/paris-air-quality)**<br>
+Can simple models predict fine particle pollution in Paris 24 hours ahead?
 
 ## Numerical physics
 
