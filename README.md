@@ -2,9 +2,9 @@
 
 # Hi, I'm Mizaan
 
-I'm a Master's student in Data Science at CentraleSupélec, with a bachelor in physics. I'm interested in AI research and quantitative finance.
+I'm a Master's student in Data Science at CentraleSupélec, with a bachelor in physics. I'm interested in AI research, machine learning, agentic AI and quantitative fields.
 
-I'm looking for a six-month internship from July 2027.
+I'm looking for a six-month internship in research or industry, from July 2027.
 
 ## Computer vision research
 
@@ -24,7 +24,7 @@ Can hidden states reveal the errors a language model is confident about?
 **[Black box vs interpretable models](https://github.com/Mizaan-Github/black-box-vs-interpretable)**<br>
 Does a readable model really cost accuracy? Tested on recidivism, unemployment and electricity demand.
 
-## Quantitative finance
+## Quantitative modelling
 
 **[QRT × ENS Data Challenge](https://github.com/Mizaan-Github/qrt-asset-allocation)**<br>
 Final rank 125th out of 2,060. What a model can forecast, and what comes from rebuilding the test set.
