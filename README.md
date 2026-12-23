@@ -14,6 +14,11 @@ Can hidden states reveal the errors a language model is confident about?
 **[Black box vs interpretable models](https://github.com/Mizaan-Github/black-box-vs-interpretable)**<br>
 Does a readable model really cost accuracy? Tested on recidivism, unemployment and electricity demand.
 
+## Computer vision research
+
+**LightPattern** · Florida Institute of Technology, 2024<br>
+A simulator that degrades camera footage in real time, to test vision algorithms for autonomous drone landing. Built during my research internship on a NASA lunar habitat project. The code is not public.
+
 ## Data challenges
 
 **[QRT × ENS Data Challenge](https://github.com/Mizaan-Github/qrt-asset-allocation)**<br>
