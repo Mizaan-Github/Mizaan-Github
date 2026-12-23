@@ -1,10 +1,12 @@
-![Mizaan Katchera. Machine learning, with a physics background](assets/banner.jpg)
+![Mizaan Katchera. Machine learning, with a physics background](assets/banner.svg)
 
 # Hi, I'm Mizaan
 
 I study Data Sciences and Business Analytics (MSc) at CentraleSupélec × ESSEC, after a bachelor in physics. I work on machine learning, and I like checking whether a result really holds.
 
 **Looking for** a six-month internship from July 2027 in AI/ML, quantitative roles or research. Open to moving anywhere.
+
+![1st in the DSBA Kaggle competition. Top 6% in the QRT × ENS Data Challenge. 1,910 questions asked to 3 language models. 50 equally accurate models compared](assets/numbers.svg)
 
 ## Selected work
 
