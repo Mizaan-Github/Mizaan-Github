@@ -2,9 +2,9 @@
 
 # Hi, I'm Mizaan
 
-I'm doing a Master in Data Science at CentraleSupélec, after a bachelor in physics. I work on machine learning, and I like checking whether a result really holds.
+I'm a Master's student in Data Science at CentraleSupélec, with a bachelor in physics. I'm interested in machine learning, AI agents and quantitative finance.
 
-**Looking for** a six-month internship from July 2027 in AI/ML, quantitative roles or research.
+I'm looking for a six-month internship from July 2027.
 
 ## Machine learning research
 
@@ -35,8 +35,25 @@ Chaos in three equations, solved with two methods.
 **[Random walks](https://github.com/Mizaan-Github/random-walks)**<br>
 Where do flies end up when they move at random between five rooms?
 
+**[Ising model](https://github.com/Mizaan-Github/ising-monte-carlo)**<br>
+The phase transition of a magnet, simulated with Monte Carlo.
+
 **[Electrical circuits](https://github.com/Mizaan-Github/electrical-circuits)**<br>
 Ten unknown currents, found with algorithms written from scratch.
+
+## Hackathons
+
+**Google Cloud × Deloitte** · November 2026<br>
+Multi-agent systems built with Google ADK.
+
+**Unaite Build Challenge #2, with Apple and MWM** · October 2026<br>
+Leasely, an iPhone app for tenants with an on-device AI assistant. One of 11 teams selected.
+
+**AI Paris Builds** · June 2026<br>
+Handover, an AI agent that maps a small company when it changes hands. 4th in the Open Track.
+
+**Ekimetrics** · May 2026<br>
+Two agents facing each other: one hides false numbers in a report, the other finds them.
 
 ## Contact
 
