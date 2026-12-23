@@ -6,6 +6,16 @@ I'm a Master's student in Data Science at CentraleSupélec, with a bachelor in p
 
 I'm looking for a six-month internship from July 2027.
 
+## Computer vision research
+
+**LightPattern** · Florida Institute of Technology, 2024<br>
+A simulator that degrades camera footage in real time, to test vision algorithms for autonomous drone landing. Built during my research internship on a NASA lunar habitat project. The code is not public.
+
+## Theoretical physics
+
+**[Bethe Ansatz for the XXZ spin chain](https://github.com/Mizaan-Github/bethe-ansatz-xxz)**<br>
+Research internship on quantum spin chains, with a check by exact diagonalisation.
+
 ## AI research
 
 **[When all samples agree](https://github.com/Mizaan-Github/confident-llm-errors)**<br>
@@ -23,16 +33,6 @@ Final rank 125th out of 2,060. What a model can forecast, and what comes from re
 
 **[Purchase prediction](https://github.com/Mizaan-Github/purchase-prediction-kaggle)**<br>
 1st place with my team in the DSBA Kaggle competition.
-
-## Computer vision research
-
-**LightPattern** · Florida Institute of Technology, 2024<br>
-A simulator that degrades camera footage in real time, to test vision algorithms for autonomous drone landing. Built during my research internship on a NASA lunar habitat project. The code is not public.
-
-## Theoretical physics
-
-**[Bethe Ansatz for the XXZ spin chain](https://github.com/Mizaan-Github/bethe-ansatz-xxz)**<br>
-Research internship on quantum spin chains, with a check by exact diagonalisation.
 
 ## Numerical physics
 
