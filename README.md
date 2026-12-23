@@ -53,14 +53,20 @@ Ten unknown currents, found with algorithms written from scratch.
 **Google Cloud × Deloitte** · November 2026<br>
 Multi-agent systems built with Google ADK.
 
+**KPMG × DSBA** · November 2026<br>
+A tool that checks a company's accounts for tax errors and fraud risks before a tax audit.
+
 **Unaite Build Challenge #2, with Apple and MWM** · October 2026<br>
 Leasely, an iPhone app for tenants with an on-device AI assistant. One of 11 teams selected.
 
-**AI Paris Builds** · June 2026<br>
+**AI Paris Builds, QRT × Hugging Face × Anthropic** · June 2026<br>
 Handover, an AI agent that maps a small company when it changes hands. 4th in the Open Track.
 
 **Ekimetrics** · May 2026<br>
 Two agents facing each other: one hides false numbers in a report, the other finds them.
+
+**Lovable Hackathon** · January 2026<br>
+Contr'Act, a web app that reads a contract and flags the risky clauses. Built in 10 hours.
 
 ## Contact
 
