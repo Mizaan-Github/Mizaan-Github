@@ -7,12 +7,15 @@ I study Data Sciences and Business Analytics (MSc) at CentraleSupélec × ESSEC,
 ### Selected work
 
 * **[When all samples agree](https://github.com/Mizaan-Github/confident-llm-errors)**: can hidden states reveal the errors a language model is confident about?
-* **QRT × ENS Data Challenge 2026**: 125th out of 2,060 at predicting asset allocation returns.
-* **DSBA Kaggle competition**: 1st place with my team, predicting online purchases.
+* **[Black box vs interpretable models](https://github.com/Mizaan-Github/black-box-vs-interpretable)**: does a readable model really cost accuracy? Tested on three problems.
+* **[Adversarial agents](https://github.com/Mizaan-Github/adversarial-agents)**: one agent hides false numbers in a financial report, the other has to find them.
+* **[Air quality in Paris](https://github.com/Mizaan-Github/paris-air-quality)**: forecasting fine particle pollution 24 hours ahead.
+* **QRT × ENS Data Challenge 2026**: final rank 125th out of 2,060.
+* **[Purchase prediction](https://github.com/Mizaan-Github/purchase-prediction-kaggle)**: 1st place with my team in the DSBA Kaggle competition.
 
-### Numerical physics
+### Physics
 
-[Lorenz attractor](https://github.com/Mizaan-Github/lorenz-attractor) · [Random walks](https://github.com/Mizaan-Github/random-walks) · [Electrical circuits](https://github.com/Mizaan-Github/electrical-circuits)
+[Bethe Ansatz](https://github.com/Mizaan-Github/bethe-ansatz-xxz) · [Lorenz attractor](https://github.com/Mizaan-Github/lorenz-attractor) · [Random walks](https://github.com/Mizaan-Github/random-walks) · [Electrical circuits](https://github.com/Mizaan-Github/electrical-circuits)
 
 ### Contact
 
