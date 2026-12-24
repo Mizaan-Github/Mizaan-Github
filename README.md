@@ -2,7 +2,7 @@
 
 # Hi, I'm Mizaan
 
-I'm a double degree student at CentraleSupélec and ESSEC Business School, with a background in theoretical physics and statistics. I have worked in machine learning, computer vision and agentic AI, from research on a NASA-linked drone project to multi-agent systems at L'Oréal.
+I'm a a student at CentraleSupélec with a background in theoretical physics and statistics. I have worked in machine learning, computer vision and agentic AI, from research on a NASA-linked drone project to multi-agent systems at L'Oréal.
 
 Between research and engineering, I'm open to roles in AI/ML engineering, quant and forward deployed engineering, and to research and PhD projects in AI, from July 2027.
 
