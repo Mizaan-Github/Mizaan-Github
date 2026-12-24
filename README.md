@@ -8,7 +8,7 @@ Between research and engineering, I'm open to roles in AI/ML engineering, quant 
 
 ## Computer vision research
 
-**LightPattern** · Florida Institute of Technology, 2024<br>
+**LightPattern** · NASA x Florida Institute of Technology, 2024<br>
 A simulator that degrades camera footage in real time, to test vision algorithms for autonomous drone landing. Built during my research internship on a NASA lunar habitat project. The code is not public.
 
 ## Theoretical physics
