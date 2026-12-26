@@ -68,9 +68,6 @@ Handover, an AI agent that maps a small company when it changes hands. 4th in th
 **Ekimetrics** · May 2026<br>
 Two agents facing each other: one hides false numbers in a report, the other finds them.
 
-**Lovable Hackathon** · January 2026<br>
-Contr'Act, a web app that reads a contract and flags the risky clauses. Built in 10 hours.
-
 ## Contact
 
 [Website](https://www.mizaankatchera.com) · [LinkedIn](https://www.linkedin.com/in/katcherami)
